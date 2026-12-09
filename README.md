@@ -12,13 +12,15 @@
 
 Erciyes dağ koşullarında arama-kurtarma ve ağır nakliye senaryolarını işleyen Three.js tabanlı 3D simülasyon.
 
-## Proje Görselleri
+## Oyun / Uygulama Görselleri
 
-<p align="center">
-  <img src="docs/gorsel-1-hero.png" alt="Erciyes Rescue: The Sovereign Convoy tanıtım görseli" width="32%" />
-  <img src="docs/gorsel-2-ozellikler.png" alt="Erciyes Rescue: The Sovereign Convoy özellik görseli" width="32%" />
-  <img src="docs/gorsel-3-mimari.png" alt="Erciyes Rescue: The Sovereign Convoy mimari görseli" width="32%" />
-</p>
+| Giriş ve operasyon ekranı | Kokpit ve görev başlangıcı |
+|---|---|
+| ![Giriş ve operasyon ekranı](docs/ekran-1-giris.png) | ![Kokpit ve görev başlangıcı](docs/ekran-2-kokpit.png) |
+
+| Operasyon anı | Arazi ve saha görünümü |
+|---|---|
+| ![Operasyon anı](docs/ekran-3-operasyon.png) | ![Arazi ve saha görünümü](docs/ekran-4-saha.png) |
 
 ## Özellikler
 
