@@ -14,13 +14,13 @@ Erciyes dağ koşullarında arama-kurtarma ve ağır nakliye senaryolarını iş
 
 ## Oyun / Uygulama Görselleri
 
-| Giriş ve operasyon ekranı | Kokpit ve görev başlangıcı |
+| Giriş ekranı | Kokpit ve operasyon başlangıcı |
 |---|---|
-| ![Giriş ve operasyon ekranı](docs/ekran-1-giris.png) | ![Kokpit ve görev başlangıcı](docs/ekran-2-kokpit.png) |
+| ![Giriş ekranı](docs/ekran-1-giris-ekrani.png) | ![Kokpit ve operasyon başlangıcı](docs/ekran-2-kokpit-operasyon.png) |
 
-| Operasyon anı | Arazi ve saha görünümü |
+| Araç hareketi ve görev anı | Saha ve çevre görünümü |
 |---|---|
-| ![Operasyon anı](docs/ekran-3-operasyon.png) | ![Arazi ve saha görünümü](docs/ekran-4-saha.png) |
+| ![Araç hareketi ve görev anı](docs/ekran-3-arac-hareket.png) | ![Saha ve çevre görünümü](docs/ekran-4-saha-gorunumu.png) |
 
 ## Özellikler
 
